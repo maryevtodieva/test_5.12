@@ -101,6 +101,36 @@
       color: #d4d4d8;
     }
 
+    .skills-section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 32px;
+    }
+
+    .skills-title {
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: #f4f4f5;
+      margin-bottom: 20px;
+    }
+
+    .skills-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .skill-tile {
+      background-color: #18181b;
+      border: 1px solid #27272a;
+      border-radius: 10px;
+      padding: 12px 20px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #e4e4e7;
+    }
+
     @media (max-width: 640px) {
       .about-card {
         flex-direction: column;
@@ -132,6 +162,16 @@
           </p>
         </div>
       </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <h2 class="skills-title">Навыки</h2>
+      <ul class="skills-list">
+        <li class="skill-tile">&lt;навык1&gt;</li>
+        <li class="skill-tile">&lt;навык2&gt;</li>
+        <li class="skill-tile">&lt;навык3&gt;</li>
+        <li class="skill-tile">&lt;навык4&gt;</li>
+      </ul>
     </section>
   </main>
 </body>
